@@ -11,7 +11,7 @@ Exploratory data analysis (EDA) case studies in Python. Each case study has a Ju
 | [Netflix Content](./netflix-content) | What does the catalog look like, and how did it grow? | Done |
 | [Diabetes Risk](./diabetes-risk) | Which health measurements are most linked to diabetes? | Done |
 | [NYC Taxi Trips](./nyc-taxi-trips) | When and where do people ride, and what affects fares and tips? | Done |
-
+| [Diamond Prices](./diamond-prices) | What really drives the price of a diamond? | Done |
 More case studies will be added regularly.
 
 ## What each folder contains
